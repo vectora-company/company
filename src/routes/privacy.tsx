@@ -7,7 +7,7 @@ export const Route = createFileRoute("/privacy")({
       { title: "Política de Privacidade — Vectora" },
       {
         property: "og:image",
-        content: `/api/og?title=${encodeURIComponent("Política de Privacidade")}&desc=${encodeURIComponent("Como o Vectora coleta, usa e protege seus dados. LGPD e GDPR compliant.")}`,
+        content: `/api/og?title=${encodeURIComponent("Política de Privacidade")}&desc=${encodeURIComponent("Como a Vectora coleta, usa e protege seus dados. LGPD e GDPR compliant.")}`,
       },
     ],
   }),
@@ -19,7 +19,7 @@ function PrivacyPage() {
     <LegalPage title="Política de Privacidade" lastUpdated="2026-07-08">
       <h2>1. Coleta de dados</h2>
       <p>
-        O Vectora é uma plataforma self-hosted. Todos os dados — conversas,
+        A Vectora é uma plataforma self-hosted. Todos os dados — conversas,
         documentos, código e histórico — ficam exclusivamente no servidor do
         cliente. A Vectora não coleta, processa ou armazena conteúdo do
         workspace.
@@ -95,7 +95,7 @@ function PrivacyPage() {
         conforme as instruções do controlador).
       </p>
       <p>
-        <strong>Natureza do processamento</strong> — como o Vectora é
+        <strong>Natureza do processamento</strong> — como a Vectora é
         self-hosted, os dados do workspace (documentos, conversas, código) ficam
         exclusivamente na infra do cliente. A Vectora processa apenas dados de
         conta necessários para autenticação e cobrança.

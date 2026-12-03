@@ -1,5 +1,5 @@
 /**
- * theme.ts — modo claro/escuro do site (paleta Min, mesma base do Vectora Chat).
+ * theme.ts — modo claro/escuro do site (paleta Min, mesma base da Vectora Chat).
  *
  * Arquitetura: `:root` define o tema escuro; a classe `.light` em <html>
  * sobrescreve os tokens. A classe `.dark` acompanha para a variant Tailwind.

@@ -2,7 +2,7 @@
 
 Aplicação web institucional e de conta da Vectora, publicada em `vectora.company`. O repositório contém a experiência pública do produto e as telas autenticadas de conta, assinatura e billing. A API de identidade, licença e billing é consumida remotamente pelo serviço `services.vectora.company`; este app não acessa os bancos de dados desse serviço diretamente.
 
-Este é um repositório independente do aplicativo desktop Vectora. O código e os serviços comerciais permanecem proprietários.
+Este é um repositório independente do aplicativo Vectora. O código e os serviços comerciais permanecem proprietários.
 
 ## O que existe
 
