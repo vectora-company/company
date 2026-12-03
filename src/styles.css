@@ -35,7 +35,7 @@
 }
 
 /* =============================================================================
-   Tokens de design — paleta "Min" (mesma base do Vectora Chat)
+   Tokens de design — paleta "Min" (mesma base da Vectora Chat)
    Arquitetura:
      :root         → valores do tema escuro (padrão) — Min Dark
      .light        → overrides do tema claro — Min Light

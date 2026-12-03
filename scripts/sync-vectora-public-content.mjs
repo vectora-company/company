@@ -7,7 +7,7 @@ const [upstreamRoadmap, fullChangelog, packageJson] = await Promise.all([
   readme("ROADMAP.md").catch(async (error) => {
     if (error.code !== "ENOENT") throw error;
     console.warn(
-      "ROADMAP.md ainda não está no branch principal do Vectora; mantendo a cópia versionada.",
+      "ROADMAP.md ainda não está no branch principal da Vectora; mantendo a cópia versionada.",
     );
     return readFile("src/content/vectora-roadmap.md", "utf8");
   }),
@@ -34,5 +34,5 @@ await Promise.all([
   ),
 ]);
 console.log(
-  `Conteúdo público do Vectora sincronizado: v${packageJson.version}`,
+  `Conteúdo público da Vectora sincronizado: v${packageJson.version}`,
 );

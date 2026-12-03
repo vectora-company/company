@@ -32,4 +32,4 @@ As correções incluídas nesta versão são listadas abaixo.
 
 # Changelog
 
-Este arquivo registra as alterações do Vectora, organizadas por versão.
+Este arquivo registra as alterações da Vectora, organizadas por versão.
