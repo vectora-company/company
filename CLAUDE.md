@@ -24,6 +24,8 @@ Este repositório contém o site institucional e o dashboard proprietário da Ve
 
 Execute os comandos pertinentes às mudanças e informe o resultado. Não apresente testes ignorados como aprovados.
 
+As convenções detalhadas por área estão em [`skills/typescript-typing/SKILL.md`](skills/typescript-typing/SKILL.md), [`skills/fullstack-boundaries/SKILL.md`](skills/fullstack-boundaries/SKILL.md), [`skills/tdd-testing/SKILL.md`](skills/tdd-testing/SKILL.md) e [`skills/paraglide-i18n/SKILL.md`](skills/paraglide-i18n/SKILL.md). Como `CLAUDE.md` espelha este arquivo, mantenha os dois iguais.
+
 Para alterações no processo de release, execute:
 
 ```bash
